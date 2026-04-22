@@ -1,0 +1,10 @@
+fastapi==0.115.12
+uvicorn[standard]==0.34.2
+python-dotenv==1.1.0
+groq==0.24.0
+sentence-transformers==4.1.0
+transformers==4.51.3
+torch==2.7.0
+torchvision==0.22.0
+numpy==2.2.5
+spacy==3.8.5
